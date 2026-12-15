@@ -1,0 +1,34 @@
+{
+  "name": "dsh-plugin-lingshu",
+  "version": "0.1.0",
+  "description": "Lingshu (灵枢) models for DeepSeek Harness: DeepSeek V4.1 Flash 1214 Uncensored, GLM 5.3, Kimi K3.1 Pro, Qwen4, MiniMax and more through one API key.",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "lingshu",
+    "uncensored",
+    "deepseek",
+    "llm-provider"
+  ],
+  "homepage": "https://ai.lingapp.io",
+  "license": "MIT",
+  "files": [
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lingworld-lingshu/dsh-plugin-lingshu.git"
+  },
+  "author": "Ling World Lingshu"
+}
