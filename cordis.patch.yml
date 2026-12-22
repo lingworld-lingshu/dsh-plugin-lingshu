@@ -14,6 +14,11 @@
             contextWindow: 1000000
             maxTokens: 128000
             input: [text, image]
+          - id: deepseek-v4.1-flash-fast-uncensored
+            name: DeepSeek V4.1 Flash Fast Uncensored (Beta)
+            contextWindow: 1000000
+            maxTokens: 128000
+            input: [text]
           - id: glm-5.3-flash-uncensored
             name: GLM 5.3 Flash Uncensored
             contextWindow: 1000000
@@ -58,3 +63,18 @@
             contextWindow: 1000000
             maxTokens: 131072
             input: [text]
+# Compact long conversations at about 600K tokens (dsh default is about 800K). Lingshu models only.
+- id: compaction-basic
+  config:
+    modelPolicies:
+      - { provider: lingshu, model: deepseek-v4.1-flash-uncensored, thresholdRatio: 0.6 }
+      - { provider: lingshu, model: deepseek-v4.1-flash-fast-uncensored, thresholdRatio: 0.6 }
+      - { provider: lingshu, model: glm-5.3-flash-uncensored, thresholdRatio: 0.6 }
+      - { provider: lingshu, model: glm-5.3-uncensored, thresholdRatio: 0.6 }
+      - { provider: lingshu, model: kimi-k3.1-pro-uncensored, thresholdRatio: 0.6 }
+      - { provider: lingshu, model: qwen4-35b-uncensored, thresholdRatio: 0.6 }
+      - { provider: lingshu, model: deepseek-v4.1-flash, thresholdRatio: 0.6 }
+      - { provider: lingshu, model: glm-5.3-flash, thresholdRatio: 0.6 }
+      - { provider: lingshu, model: kimi-k3.1-pro, thresholdRatio: 0.6 }
+      - { provider: lingshu, model: minimax-m3.1-flash, thresholdRatio: 0.6 }
+      - { provider: lingshu, model: lingshu-ergo, thresholdRatio: 0.6 }

@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-lingshu",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Lingshu (灵枢) models for DeepSeek Harness: DeepSeek V4.1 Flash 1214 Uncensored, GLM 5.3, Kimi K3.1 Pro, Qwen4, MiniMax and more through one API key.",
   "keywords": [
     "dsh-plugin",
